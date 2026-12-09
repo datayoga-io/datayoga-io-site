@@ -1,0 +1,157 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+{% include v3/head.html title=page.seo_title description=page.description %}
+{% include v3/page-styles.html %}
+</head>
+<body>
+{% include v3/nav.html %}
+
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow">{{ page.hero.eyebrow }}</div>
+      <h1>{{ page.hero.heading }}</h1>
+      <p class="sub">{{ page.hero.text }}</p>
+      <div class="ctas">
+        <a class="btn primary" href="/#contact">{{ page.hero.cta }}</a>
+        <a class="btn ghost" href="#process">See the migration process</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>{{ page.overview.heading }}</h2>
+        {% for p in page.overview.paragraphs %}<p>{{ p }}</p>{% endfor %}
+      </div>
+      <div class="cols">
+        {% for b in page.benefits %}
+        <div class="col">
+          <h3>{{ b.heading }}</h3>
+          {% for p in b.paragraphs %}<p>{{ p }}</p>{% endfor %}
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">How it works</div>
+        <h2>{{ page.how_it_works.heading }}</h2>
+        <p>{{ page.how_it_works.text }}</p>
+      </div>
+      <figure class="diagram">
+        <div class="scroll">
+          <svg viewBox="0 0 640 260" role="img" aria-labelledby="etlTitle etlDesc" font-family="Geist, system-ui, sans-serif">
+            <title id="etlTitle">How DataYoga migrates legacy ETL</title>
+            <desc id="etlDesc">Legacy mappings, workflows and sources are assessed, converted into a target-agnostic format, then rendered into the dialect of the target platform, such as Snowflake, dbt, Spark or Databricks. Validation and regression testing against the legacy output run across the process.</desc>
+            <defs><marker id="ea" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9EA2BC"/></marker></defs>
+            <g font-size="12.5" fill="#0D0E1F">
+              <rect x="8" y="40" width="104" height="160" rx="10" fill="#EEEFF4" stroke="#DADDE9"/>
+              <text x="60" y="30" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#585D72" letter-spacing="1">LEGACY ETL</text>
+              <rect x="20" y="58" width="80" height="30" rx="6" fill="#FFFFFF"/><text x="60" y="77" text-anchor="middle">Mappings</text>
+              <rect x="20" y="105" width="80" height="30" rx="6" fill="#FFFFFF"/><text x="60" y="124" text-anchor="middle">Workflows</text>
+              <rect x="20" y="152" width="80" height="30" rx="6" fill="#FFFFFF"/><text x="60" y="171" text-anchor="middle">Sources</text>
+
+              <rect x="138" y="88" width="104" height="64" rx="10" fill="#FFFFFF" stroke="#DADDE9"/>
+              <text x="190" y="116" text-anchor="middle" font-weight="600">Assessment</text>
+              <text x="190" y="136" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="8.5" fill="#585D72">COMPLEXITY REPORT</text>
+
+              <rect x="268" y="88" width="104" height="64" rx="10" fill="#E3F0FF" stroke="#0066D6"/>
+              <text x="320" y="116" text-anchor="middle" font-weight="600">Conversion</text>
+              <text x="320" y="136" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="8.5" fill="#0066D6">TARGET-AGNOSTIC</text>
+
+              <rect x="398" y="88" width="104" height="64" rx="10" fill="#ECEAFB" stroke="#3424C4"/>
+              <text x="450" y="116" text-anchor="middle" font-weight="600">Rendering</text>
+              <text x="450" y="136" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="8.5" fill="#3424C4">TARGET DIALECT</text>
+
+              <rect x="528" y="40" width="104" height="160" rx="10" fill="#E1F2E8" stroke="#1F7A4D"/>
+              <text x="580" y="30" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#585D72" letter-spacing="1">TARGET</text>
+              <rect x="540" y="54" width="80" height="28" rx="6" fill="#FFFFFF"/><text x="580" y="72" text-anchor="middle">Snowflake</text>
+              <rect x="540" y="90" width="80" height="28" rx="6" fill="#FFFFFF"/><text x="580" y="108" text-anchor="middle">dbt</text>
+              <rect x="540" y="126" width="80" height="28" rx="6" fill="#FFFFFF"/><text x="580" y="144" text-anchor="middle">Spark</text>
+              <rect x="540" y="162" width="80" height="28" rx="6" fill="#FFFFFF"/><text x="580" y="180" text-anchor="middle">Databricks</text>
+            </g>
+            <g stroke="#9EA2BC" stroke-width="1.5" marker-end="url(#ea)">
+              <line x1="114" y1="120" x2="134" y2="120"/><line x1="244" y1="120" x2="264" y2="120"/>
+              <line x1="374" y1="120" x2="394" y2="120"/><line x1="504" y1="120" x2="524" y2="120"/>
+            </g>
+            <line x1="8" y1="222" x2="632" y2="222" stroke="#DADDE9" stroke-dasharray="3 4"/>
+            <text x="320" y="246" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="10" fill="#585D72" letter-spacing=".5">AUTOMATED VALIDATION AND REGRESSION TESTING AGAINST THE LEGACY OUTPUT</text>
+          </svg>
+        </div>
+        <figcaption><span>Assess, convert, render and validate.</span><i>Conceptual</i></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Migration process</div>
+        <h2>{{ page.process.heading }}</h2>
+      </div>
+      <ol class="steps">
+        {% for s in page.process.steps %}
+        <li class="step">
+          <span class="n">{{ forloop.index | prepend: '0' }}</span>
+          <h3>{{ s.title }}<span class="subtitle">{{ s.subtitle }}</span></h3>
+          <p>{{ s.text }}</p>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </section>
+
+  <section id="questions">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Planning a migration</div>
+        <h2>{{ page.questions.heading }}</h2>
+      </div>
+      <div class="cols">
+        {% for q in page.questions.list %}
+        <div class="col">
+          <h3>{{ q.name }}</h3>
+          <ul>{% for i in q.items %}<li>{{ i }}</li>{% endfor %}</ul>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section id="informatica">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Informatica migration</div>
+        <h2>{{ page.informatica.heading }}</h2>
+        <p>{{ page.informatica.text }}</p>
+      </div>
+      <div class="links">
+        {% for l in page.informatica.links %}<a class="btn ghost" href="{{ l.link }}">{{ l.name }}</a>{% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap cta">
+      <div class="sec-head">
+        <div class="eyebrow">Let's talk</div>
+        <h2>{{ page.cta.heading }}</h2>
+        <p>{{ page.cta.text }}</p>
+        <p class="alt">Prefer email? <a href="mailto:info@datayoga.io">info@datayoga.io</a></p>
+      </div>
+      <a class="btn primary" href="/#contact">{{ page.cta.button }}</a>
+    </div>
+  </section>
+</main>
+
+{% include v3/footer.html %}
+</body>
+</html>

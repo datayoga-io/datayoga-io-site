@@ -1,0 +1,188 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+{% include v3/head.html title=page.seo_title description=page.description %}
+{% include v3/page-styles.html %}
+</head>
+<body>
+{% include v3/nav.html %}
+
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow">{{ page.hero.eyebrow }}</div>
+      <h1>{{ page.hero.heading }}</h1>
+      {% for p in page.hero.paragraphs %}<p class="sub">{{ p }}</p>{% endfor %}
+      {% if page.hero.route %}<div class="route">{% for r in page.hero.route %}{% unless forloop.first %}<span aria-hidden="true">→</span>{% endunless %}<b>{{ r }}</b>{% endfor %}</div>{% endif %}
+      <div class="ctas">
+        {% for b in page.hero.buttons %}<a class="btn {% if forloop.first %}primary{% else %}ghost{% endif %}" href="{{ b.link }}">{{ b.name }}</a>{% endfor %}
+      </div>
+    </div>
+  </div>
+
+  {% for s in page.sections %}
+  <section{% if s.id %} id="{{ s.id }}"{% endif %}>
+    <div class="wrap">
+    {% case s.type %}
+    {% when 'split' %}
+      <div class="split">
+        <div class="body">
+          <div class="sec-head">
+            {% if s.eyebrow %}<div class="eyebrow">{{ s.eyebrow }}</div>{% endif %}
+            <h2>{{ s.heading }}</h2>
+          </div>
+          {% for p in s.paragraphs %}<p>{{ p }}</p>{% endfor %}
+        </div>
+        <img src="{{ s.image.src }}" alt="{{ s.image.alt }}" loading="lazy">
+      </div>
+    {% when 'form' %}
+      <div class="form-wrap">
+        <div class="sec-head">
+          {% if s.eyebrow %}<div class="eyebrow">{{ s.eyebrow }}</div>{% endif %}
+          <h2>{{ s.heading }}</h2>
+          {% for p in s.paragraphs %}<p>{{ p }}</p>{% endfor %}
+          <p class="alt">Prefer email? <a href="mailto:info@datayoga.io">info@datayoga.io</a></p>
+        </div>
+        <form class="v3-form" action="{{ s.action }}" method="POST" novalidate data-success="Thanks, we've got your request. We'll be in touch by email.">
+          <input type="hidden" name="_subject" value="{{ s.subject }}">
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="row2">
+            <div class="form-group">
+              <label for="f-first">First name</label>
+              <input id="f-first" type="text" name="first_name" autocomplete="given-name" required data-msg="Please enter your first name." aria-describedby="f-first-err">
+              <span class="err" id="f-first-err" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="f-last">Last name <span class="optional">(optional)</span></label>
+              <input id="f-last" type="text" name="last_name" autocomplete="family-name">
+            </div>
+          </div>
+          <div class="row2">
+            <div class="form-group">
+              <label for="f-email">Work email</label>
+              <input id="f-email" type="email" name="email" autocomplete="email" required data-msg="Please enter a valid work email." aria-describedby="f-email-err">
+              <span class="err" id="f-email-err" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="f-phone">Phone <span class="optional">(optional)</span></label>
+              <input id="f-phone" type="tel" name="phone" autocomplete="tel">
+            </div>
+          </div>
+          <div class="row2">
+            <div class="form-group">
+              <label for="f-project">Project title <span class="optional">(optional)</span></label>
+              <input id="f-project" type="text" name="Project_title">
+            </div>
+            <div class="form-group">
+              <label for="f-target">Target platform <span class="optional">(optional)</span></label>
+              <select id="f-target" name="service_name">
+                <option value="">Select a platform</option>
+                {% for o in s.targets %}<option value="{{ o.value }}">{{ o.name }}</option>{% endfor %}
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="f-message">Message <span class="optional">(optional)</span></label>
+            <textarea id="f-message" name="message"></textarea>
+          </div>
+          <button type="submit" class="btn primary">{{ s.button }}</button>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    {% else %}
+      <div class="sec-head">
+        {% if s.eyebrow %}<div class="eyebrow">{{ s.eyebrow }}</div>{% endif %}
+        <h2>{{ s.heading }}</h2>
+        {% if s.text %}<p>{{ s.text }}</p>{% endif %}
+      </div>
+      {% case s.type %}
+      {% when 'cols' %}
+      <div class="cols">
+        {% for c in s.items %}
+        <div class="col">
+          <h3>{{ c.heading }}</h3>
+          {% if c.text %}<p>{{ c.text }}</p>{% endif %}
+          {% if c.list %}<ul>{% for i in c.list %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}
+          {% if c.link %}<a class="arrow-link" href="{{ c.link }}">{{ c.link_name }} →</a>{% endif %}
+        </div>
+        {% endfor %}
+      </div>
+      {% when 'steps' %}
+      <ol class="steps">
+        {% for st in s.steps %}
+        <li class="step">
+          <span class="n">{{ forloop.index | prepend: '0' }}</span>
+          <h3>{{ st.title }}<span class="subtitle">{{ st.subtitle }}</span></h3>
+          <p>{{ st.text }}{% if st.code %}<code class="cmd">{{ st.code }}</code>{% endif %}</p>
+        </li>
+        {% endfor %}
+      </ol>
+      {% when 'faq' %}
+      <div class="faq">
+        {% for q in s.questions %}
+        <details><summary>{{ q.question }}</summary><p>{{ q.answer }}</p></details>
+        {% endfor %}
+      </div>
+      {% when 'code' %}
+      <div class="cols">
+        {% for ex in s.items %}
+        <figure class="code">
+          <figcaption>{{ ex.title }}</figcaption>
+          <pre><code>{{ ex.yaml | strip | escape }}</code></pre>
+        </figure>
+        {% endfor %}
+      </div>
+      {% when 'stats' %}
+      <dl class="stats">
+        {% for st in s.items %}<div><dt>{{ st.metric }}</dt><dd>{{ st.value }}</dd></div>{% endfor %}
+      </dl>
+      {% when 'links' %}
+      <div class="links">
+        {% for l in s.links %}<a class="btn ghost" href="{{ l.url }}">{{ l.name }}</a>{% endfor %}
+      </div>
+      {% when 'diagram' %}
+      {% include {{ s.include }} %}
+      {% endcase %}
+    {% endcase %}
+    </div>
+  </section>
+  {% endfor %}
+
+  {% if page.url contains 'informatica' %}
+  <section id="related">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Legacy ETL modernization</div>
+        <h2>More on Informatica migration</h2>
+      </div>
+      <div class="links">
+        {% assign related = "/etl-migration/|Legacy ETL modernization,/informatica-migration-assessment/|Migration assessment,/convert-informatica-mappings/|Convert Informatica mappings,/informatica-to-dbt-migration/|Informatica to dbt,/informatica-to-snowflake-migration/|Informatica to Snowflake" | split: "," %}
+        {% for r in related %}{% assign parts = r | split: "|" %}{% if parts[0] != page.url %}<a class="btn ghost" href="{{ parts[0] }}">{{ parts[1] }}</a>{% endif %}{% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  {% if page.cta %}
+  <section id="contact">
+    <div class="wrap cta">
+      <div class="sec-head">
+        <div class="eyebrow">Let's talk</div>
+        <h2>{{ page.cta.heading }}</h2>
+        <p>{{ page.cta.text }}</p>
+        <p class="alt">Prefer email? <a href="mailto:info@datayoga.io">info@datayoga.io</a></p>
+      </div>
+      <div class="ctas">
+        {% for b in page.cta.buttons %}<a class="btn {% if forloop.first %}primary{% else %}ghost{% endif %}" href="{{ b.link }}">{{ b.name }}</a>{% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+</main>
+
+{% include v3/footer.html %}
+{% include v3/form-script.html %}
+</body>
+</html>
