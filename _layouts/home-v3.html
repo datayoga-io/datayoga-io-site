@@ -101,7 +101,7 @@
 .contact .alt a{color:var(--accent)}
 .contact-form{display:grid;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:28px}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.form-group{display:grid;gap:6px}
+.form-group{display:grid;gap:6px;align-content:start}
 .form-group label{font-size:.9rem;font-weight:500}
 .form-group .optional{color:var(--muted);font-weight:400}
 .form-group input,.form-group textarea{font:inherit;font-size:1rem;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:.7em .85em;width:100%}
@@ -125,6 +125,8 @@
 .layer li{font-size:.88rem;padding:3px 11px;border-radius:99px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
 .layer li a{text-decoration:none}.layer li a:hover{color:var(--accent)}
 .layer li.own{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-deep);font-weight:500}
+.layer li.own{padding:0}
+.layer li.own a{display:block;padding:3px 11px;border-radius:inherit}
 .layer li.own small{font-family:var(--mono);font-size:.68rem;font-weight:400;margin-left:4px}
 .stack-note{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:14px;font-size:.88rem;color:var(--muted)}
 @media (max-width:760px){.layer{grid-template-columns:1fr;gap:10px}}
@@ -175,7 +177,7 @@
           <p>A slow, expensive Snowflake batch process was moved to DuckDB on Azure Batch and refactored for performance.</p>
         </article>
       </div>
-      <p class="closing">What could a different architecture do for your business?</p>
+      <p class="closing"><a href="#contact">What could a different architecture do for your business?</a></p>
     </div>
   </section>
 
@@ -223,9 +225,9 @@
           <p>That doesn't mean starting over. For each part of your architecture, we help you decide what to keep, what to improve, what to add and what to replace.</p>
         </div>
         <figure class="diagram" style="margin:0">
-          <svg viewBox="0 0 600 420" role="img" aria-labelledby="dgTitle dgDesc" font-family="Geist, system-ui, sans-serif">
+          <svg viewBox="0 0 600 440" role="img" aria-labelledby="dgTitle dgDesc" font-family="Geist, system-ui, sans-serif">
             <title id="dgTitle">Conceptual data architecture</title>
-            <desc id="dgDesc">Data sources and an existing data platform form the foundation. Above it, four processing components are tagged: one retained, one optimized, one added as a complement and one replaced. Consumers at the top include applications, dashboards, people and AI agents.</desc>
+            <desc id="dgDesc">Data sources and an existing data platform form the foundation. Above it, four processing components are tagged: one retained, one optimized, one added and one replaced. Consumers at the top include applications, dashboards, people and AI agents.</desc>
             <defs>
               <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9EA2BC"/></marker>
             </defs>
@@ -239,48 +241,48 @@
             </g>
             <!-- arrows up -->
             <g stroke="#9EA2BC" stroke-width="1.5" marker-end="url(#ar)">
-              <line x1="85" y1="146" x2="85" y2="80"/><line x1="228" y1="146" x2="228" y2="80"/>
-              <line x1="371" y1="146" x2="371" y2="80"/><line x1="514" y1="146" x2="514" y2="80"/>
+              <line x1="85" y1="124" x2="85" y2="82"/><line x1="228" y1="124" x2="228" y2="82"/>
+              <line x1="371" y1="124" x2="371" y2="82"/><line x1="514" y1="124" x2="514" y2="82"/>
             </g>
             <!-- processing -->
-            <text x="20" y="140" font-family="Geist Mono, ui-monospace, monospace" font-size="11" fill="#585D72" letter-spacing="1">PROCESSING &amp; SERVING</text>
+            <text x="20" y="148" font-family="Geist Mono, ui-monospace, monospace" font-size="11" fill="#585D72" letter-spacing="1">PROCESSING &amp; SERVING</text>
             <g font-size="13">
-              <rect x="20" y="152" width="130" height="84" rx="8" fill="#EEEFF4" stroke="#DADDE9"/>
-              <text x="85" y="186" text-anchor="middle" fill="#0D0E1F">Batch</text><text x="85" y="204" text-anchor="middle" fill="#0D0E1F">analytics</text>
-              <rect x="44" y="214" width="82" height="16" rx="8" fill="#FFFFFF"/><text x="85" y="226" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#585D72">RETAINED</text>
+              <rect x="20" y="160" width="130" height="84" rx="8" fill="#EEEFF4" stroke="#DADDE9"/>
+              <text x="85" y="194" text-anchor="middle" fill="#0D0E1F">Batch</text><text x="85" y="212" text-anchor="middle" fill="#0D0E1F">analytics</text>
+              <rect x="44" y="222" width="82" height="16" rx="8" fill="#FFFFFF"/><text x="85" y="234" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#585D72">RETAINED</text>
 
-              <rect x="163" y="152" width="130" height="84" rx="8" fill="#E3F0FF" stroke="#0066D6"/>
-              <text x="228" y="186" text-anchor="middle" fill="#0D0E1F">Pipelines</text><text x="228" y="204" text-anchor="middle" fill="#0D0E1F">and SQL logic</text>
-              <rect x="187" y="214" width="82" height="16" rx="8" fill="#FFFFFF"/><text x="228" y="226" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#0066D6">OPTIMIZED</text>
+              <rect x="163" y="160" width="130" height="84" rx="8" fill="#E3F0FF" stroke="#0066D6"/>
+              <text x="228" y="194" text-anchor="middle" fill="#0D0E1F">Pipelines</text><text x="228" y="212" text-anchor="middle" fill="#0D0E1F">and SQL logic</text>
+              <rect x="187" y="222" width="82" height="16" rx="8" fill="#FFFFFF"/><text x="228" y="234" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#0066D6">OPTIMIZED</text>
 
-              <rect x="306" y="152" width="130" height="84" rx="8" fill="#E1F2E8" stroke="#1F7A4D" stroke-dasharray="5 4"/>
-              <text x="371" y="186" text-anchor="middle" fill="#0D0E1F">Cache</text><text x="371" y="204" text-anchor="middle" fill="#0D0E1F">and index</text>
-              <rect x="330" y="214" width="82" height="16" rx="8" fill="#FFFFFF"/><text x="371" y="226" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#1F7A4D">ADDED</text>
+              <rect x="306" y="160" width="130" height="84" rx="8" fill="#E1F2E8" stroke="#1F7A4D" stroke-dasharray="5 4"/>
+              <text x="371" y="194" text-anchor="middle" fill="#0D0E1F">Cache</text><text x="371" y="212" text-anchor="middle" fill="#0D0E1F">and index</text>
+              <rect x="330" y="222" width="82" height="16" rx="8" fill="#FFFFFF"/><text x="371" y="234" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#1F7A4D">ADDED</text>
 
-              <rect x="449" y="152" width="131" height="84" rx="8" fill="#ECEAFB" stroke="#3424C4"/>
-              <text x="514" y="186" text-anchor="middle" fill="#0D0E1F">Compute</text><text x="514" y="204" text-anchor="middle" fill="#0D0E1F">engine</text>
-              <rect x="473" y="214" width="82" height="16" rx="8" fill="#FFFFFF"/><text x="514" y="226" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#3424C4">REPLACED</text>
+              <rect x="449" y="160" width="131" height="84" rx="8" fill="#ECEAFB" stroke="#3424C4"/>
+              <text x="514" y="194" text-anchor="middle" fill="#0D0E1F">Compute</text><text x="514" y="212" text-anchor="middle" fill="#0D0E1F">engine</text>
+              <rect x="473" y="222" width="82" height="16" rx="8" fill="#FFFFFF"/><text x="514" y="234" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#3424C4">REPLACED</text>
             </g>
             <!-- arrows from foundation -->
             <g stroke="#9EA2BC" stroke-width="1.5" marker-end="url(#ar)">
-              <line x1="85" y1="300" x2="85" y2="242"/><line x1="228" y1="300" x2="228" y2="242"/>
-              <line x1="371" y1="300" x2="371" y2="242"/><line x1="514" y1="300" x2="514" y2="242"/>
+              <line x1="85" y1="292" x2="85" y2="252"/><line x1="228" y1="292" x2="228" y2="252"/>
+              <line x1="371" y1="292" x2="371" y2="252"/><line x1="514" y1="292" x2="514" y2="252"/>
             </g>
             <!-- foundation -->
-            <text x="20" y="294" font-family="Geist Mono, ui-monospace, monospace" font-size="11" fill="#585D72" letter-spacing="1">DATA FOUNDATION · STAYS WHERE IT IS</text>
-            <rect x="20" y="304" width="560" height="56" rx="10" fill="#0D0E1F"/>
-            <text x="300" y="338" text-anchor="middle" font-size="14" fill="#FFFFFF" font-weight="500">Sources and existing storage / data platform</text>
+            <text x="20" y="316" font-family="Geist Mono, ui-monospace, monospace" font-size="11" fill="#585D72" letter-spacing="1">DATA FOUNDATION · STAYS WHERE IT IS</text>
+            <rect x="20" y="328" width="560" height="56" rx="10" fill="#0D0E1F"/>
+            <text x="300" y="362" text-anchor="middle" font-size="14" fill="#FFFFFF" font-weight="500">Sources and existing storage / data platform</text>
             <!-- cross-cutting -->
-            <text x="300" y="398" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="10.5" fill="#585D72" letter-spacing=".5">INTEGRITY · SECURITY · GOVERNANCE · COMPLEXITY · COST</text>
-            <line x1="20" y1="378" x2="580" y2="378" stroke="#DADDE9" stroke-dasharray="3 4"/>
+            <text x="300" y="424" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="10.5" fill="#585D72" letter-spacing=".5">INTEGRITY · SECURITY · GOVERNANCE · COMPLEXITY · COST</text>
+            <line x1="20" y1="402" x2="580" y2="402" stroke="#DADDE9" stroke-dasharray="3 4"/>
           </svg>
-          <figcaption><span>You don't have to move your data to move forward.</span><i>Conceptual</i></figcaption>
+          <figcaption><span>You don't have to move your data to move forward.</span></figcaption>
         </figure>
       </div>
       <div class="decisions">
         <div class="decision"><span class="chip retain">Retain</span><h3>Preserve what works.</h3><p>Keep valuable platforms, data and business logic.</p></div>
         <div class="decision"><span class="chip optimize">Optimize</span><h3>Make it work better.</h3><p>Improve performance, cost and processing patterns.</p></div>
-        <div class="decision"><span class="chip complement">Complement</span><h3>Add where it matters.</h3><p>Introduce an engine, cache, index or processing path where it's needed.</p></div>
+        <div class="decision"><span class="chip complement">Add</span><h3>Add where it matters.</h3><p>Introduce an engine, cache, index or processing path where it's needed.</p></div>
         <div class="decision"><span class="chip replace">Replace</span><h3>Change what no longer fits.</h3><p>Replatform or reengineer selectively, where the evidence supports it.</p></div>
       </div>
       <p class="closing">The goal isn't more technology. It's the right combination for your data, your business and your economics.</p>
@@ -330,7 +332,7 @@
         <p>We combine data architecture and engineering experience with the ability to understand, transform and validate complex data logic across technologies. We don't stop at recommending a better architecture: we can help you prove it and put it into production.</p>
         <div class="links">
           <a class="arrow-link" href="/about/">Meet the team →</a>
-          <a class="arrow-link" href="#approach">How we think about data agility →</a>
+          <a class="arrow-link" href="#approach">See our approach ↑</a>
         </div>
       </div>
       <ul class="pillars">
@@ -351,7 +353,7 @@
       </div>
       <div class="stack">
         <div class="layer"><h3>BI &amp; analytics<small>Who queries</small></h3><ul>
-          <li>Power BI</li><li>Looker</li></ul></div>
+          <li>Power BI</li><li>Looker</li><li>Tableau</li></ul></div>
         <div class="layer"><h3>Real-time analytics</h3><ul>
           <li>ClickHouse</li><li>Edelbyte</li><li>StarRocks</li><li>Apache Pinot</li><li>Apache Druid</li><li>Kusto (Azure Data Explorer)</li></ul></div>
         <div class="layer"><h3>Warehouses &amp; lakehouses</h3><ul>
@@ -359,13 +361,13 @@
         <div class="layer"><h3>Query &amp; compute engines</h3><ul>
           <li>Apache Spark</li><li>Trino</li><li>Presto</li><li>Apache Hive</li><li>Amazon Athena</li><li><a href="#results">Amazon EMR</a></li><li><a href="#results">Azure Batch</a></li><li><a href="#results">DuckDB</a></li><li>MotherDuck</li><li>Polars</li><li>Pandas</li><li>Ray</li></ul></div>
         <div class="layer"><h3>Transformation &amp; orchestration</h3><ul>
-          <li>dbt</li><li>Snowpark</li><li class="own"><a href="https://github.com/datayoga-io/tracemodel" target="_blank" rel="noopener">TraceModel</a><small>open source</small></li><li>Dagster</li><li>Prefect</li></ul></div>
+          <li>dbt</li><li>Snowpark</li><li class="own"><a href="https://github.com/datayoga-io/tracemodel" target="_blank" rel="noopener">TraceModel<small>open source</small></a></li><li>Dagster</li><li>Prefect</li><li>Airflow</li><li><a href="/etl-migration/">Informatica</a></li><li>SSIS</li></ul></div>
         <div class="layer"><h3>Ingestion &amp; streaming</h3><ul>
-          <li>Fivetran</li><li>Airbyte</li><li>AWS Glue</li><li><a href="/etl-migration/">Informatica</a></li><li>SSIS</li><li>Apache Kafka</li><li>Amazon Kinesis</li><li>Apache Flink</li></ul></div>
+          <li>Fivetran</li><li>Airbyte</li><li>AWS Glue</li><li>Apache Kafka</li><li>Amazon Kinesis</li><li>Apache Flink</li></ul></div>
         <div class="layer"><h3>Lakehouse storage &amp; governance</h3><ul>
           <li>Apache Iceberg</li><li>Delta Lake</li><li>Apache Hudi</li><li>Hadoop</li><li>Unity Catalog</li></ul></div>
         <div class="layer"><h3>Databases<small>The foundation</small></h3><ul>
-          <li>Postgres (PostgreSQL)</li><li>Amazon Aurora</li><li>AlloyDB</li><li>Oracle</li><li>MongoDB</li><li>Cassandra</li><li>HBase</li><li>Azure Cosmos DB</li><li>Redis</li><li>TimescaleDB</li><li>InfluxDB</li><li>QuestDB</li></ul></div>
+          <li>PostgreSQL</li><li>Amazon Aurora</li><li>AlloyDB</li><li>Oracle</li><li>MongoDB</li><li>Cassandra</li><li>HBase</li><li>Azure Cosmos DB</li><li>Redis</li><li>TimescaleDB</li><li>InfluxDB</li><li>QuestDB</li></ul></div>
       </div>
       <p class="stack-note"><span>Data flows up: the foundation at the bottom, the people and systems that use it at the top.</span><span>We're platform-independent.</span></p>
     </div>
