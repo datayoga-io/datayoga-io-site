@@ -1,0 +1,39 @@
+<figure class="diagram">
+  <div class="scroll">
+    <svg viewBox="0 0 640 280" role="img" aria-labelledby="dtTitle dtDesc" font-family="Geist, system-ui, sans-serif">
+      <title id="dtTitle">How DataYoga Transform works</title>
+      <desc id="dtDesc">Data sources such as databases, streams, files, APIs and cloud storage flow into DataYoga Transform, which runs a YAML job made of steps such as read_csv, add_field and write_sql, and writes to the same kinds of targets.</desc>
+      <defs><marker id="dta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9EA2BC"/></marker></defs>
+      <g font-size="12.5" fill="#0D0E1F">
+        <text x="83" y="28" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#585D72" letter-spacing="1">SOURCES</text>
+        <rect x="8" y="38" width="150" height="214" rx="10" fill="#EEEFF4" stroke="#DADDE9"/>
+        <rect x="20" y="52" width="126" height="30" rx="6" fill="#FFFFFF"/><text x="83" y="71" text-anchor="middle">Databases</text>
+        <rect x="20" y="91" width="126" height="30" rx="6" fill="#FFFFFF"/><text x="83" y="110" text-anchor="middle">Streams</text>
+        <rect x="20" y="130" width="126" height="30" rx="6" fill="#FFFFFF"/><text x="83" y="149" text-anchor="middle">Files</text>
+        <rect x="20" y="169" width="126" height="30" rx="6" fill="#FFFFFF"/><text x="83" y="188" text-anchor="middle">APIs</text>
+        <rect x="20" y="208" width="126" height="30" rx="6" fill="#FFFFFF"/><text x="83" y="227" text-anchor="middle">Cloud storage</text>
+
+        <text x="557" y="28" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#585D72" letter-spacing="1">TARGETS</text>
+        <rect x="482" y="38" width="150" height="214" rx="10" fill="#E1F2E8" stroke="#1F7A4D"/>
+        <rect x="494" y="52" width="126" height="30" rx="6" fill="#FFFFFF"/><text x="557" y="71" text-anchor="middle">Databases</text>
+        <rect x="494" y="91" width="126" height="30" rx="6" fill="#FFFFFF"/><text x="557" y="110" text-anchor="middle">Streams</text>
+        <rect x="494" y="130" width="126" height="30" rx="6" fill="#FFFFFF"/><text x="557" y="149" text-anchor="middle">Files</text>
+        <rect x="494" y="169" width="126" height="30" rx="6" fill="#FFFFFF"/><text x="557" y="188" text-anchor="middle">APIs</text>
+        <rect x="494" y="208" width="126" height="30" rx="6" fill="#FFFFFF"/><text x="557" y="227" text-anchor="middle">Cloud storage</text>
+      </g>
+      <rect x="226" y="66" width="188" height="158" rx="10" fill="#0D0E1F"/>
+      <text x="320" y="96" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">DataYoga Transform</text>
+      <text x="320" y="116" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9" fill="#9EA2BC" letter-spacing=".5">TRANSFORM_JOB.YAML</text>
+      <g font-family="Geist Mono, ui-monospace, monospace" font-size="11" fill="#E6E7F0">
+        <text x="250" y="148">- uses: read_csv</text>
+        <text x="250" y="172">- uses: add_field</text>
+        <text x="250" y="196">- uses: write_sql</text>
+      </g>
+      <g stroke="#9EA2BC" stroke-width="1.5" marker-end="url(#dta)">
+        <line x1="160" y1="145" x2="222" y2="145"/><line x1="416" y1="145" x2="478" y2="145"/>
+      </g>
+      <text x="320" y="252" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" fill="#585D72" letter-spacing="1">LOW-CODE DATA PIPELINE</text>
+    </svg>
+  </div>
+  <figcaption><span>Define the steps in YAML. DataYoga Transform runs them.</span><i>Conceptual</i></figcaption>
+</figure>

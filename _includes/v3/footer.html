@@ -1,0 +1,42 @@
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="/assets/images/logo-light.png" alt="DataYoga" height="28" style="height:28px;width:auto">
+        <p class="sig">DataYoga. <span>Data Agility by Design.</span></p>
+      </div>
+      <div><h4>What we do</h4><ul>
+        <li><a href="/#services">Data architecture &amp; engineering</a></li>
+        <li><a href="/#results">Real results</a></li>
+        <li><a href="/#approach">Our approach</a></li>
+        <li><a href="/#engagement">How we work with you</a></li>
+      </ul></div>
+      <div><h4>Legacy ETL modernization</h4><ul>
+        <li><a href="/etl-migration/">Overview</a></li>
+        <li><a href="/informatica-migration-assessment/">Informatica migration assessment</a></li>
+        <li><a href="/convert-informatica-mappings/">Convert Informatica mappings</a></li>
+        <li><a href="/informatica-to-dbt-migration/">Informatica to dbt</a></li>
+        <li><a href="/informatica-to-snowflake-migration/">Informatica to Snowflake</a></li>
+        <li><a href="/datayoga-transform/">DataYoga Transform</a></li>
+        <li><a href="https://github.com/datayoga-io/tracemodel" target="_blank" rel="noopener">TraceModel (open source)</a></li>
+      </ul></div>
+      <div><h4>More</h4><ul>
+        <li><a href="/solutions/applied-ai-for-finance/">Applied AI for finance</a></li>
+        <li><a href="/resources/">Resources</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="mailto:info@datayoga.io">info@datayoga.io</a></li>
+      </ul></div>
+    </div>
+    <p class="copy">© 2026 DataYoga</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var t=document.querySelector('.nav-toggle'), l=document.getElementById('nav-links');
+  t.addEventListener('click',function(){var o=l.classList.toggle('open');t.setAttribute('aria-expanded',o);});
+  l.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){l.classList.remove('open');t.setAttribute('aria-expanded','false');var d=a.closest('details');if(d)d.open=false;});});
+  document.addEventListener('click',function(e){document.querySelectorAll('.nav-links details[open]').forEach(function(d){if(!d.contains(e.target))d.open=false;});});
+})();
+</script>

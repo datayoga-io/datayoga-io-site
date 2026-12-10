@@ -8,24 +8,41 @@
 # url: /wordpress-hosting
 #  - text: 404
 #   url: /404
-- text: Informatica Migration
-  url: "#"
+- text: What We Do
+  url: /#services
   submenu:
-    - text: Convert Informatica Mappings 
+    - text: Real Results
+      url: /#results
+    - text: What Are You Trying to Solve?
+      url: /#situations
+    - text: Our Approach
+      url: /#approach
+    - text: Services
+      url: /#services
+    - text: How We Work With You
+      url: /#engagement
+    - text: Why DataYoga
+      url: /#why
+- text: Legacy ETL Modernization
+  url: /etl-migration/
+  submenu:
+    - text: Legacy ETL Modernization Overview
+      url: /etl-migration/
+    - text: Informatica Migration Assessment
+      url: /informatica-migration-assessment/
+    - text: Convert Informatica Mappings
       url: /convert-informatica-mappings/
     - text: Informatica to dbt
-      url: /informatica-to-dbt-migration/ 
+      url: /informatica-to-dbt-migration/
     - text: Informatica to Snowflake
       url: /informatica-to-snowflake-migration/
-    - text: ETL Migration
-      url: /etl-migration/
-    - text: Migration Assessment
-      url: /informatica-migration-assessment
-- text: Data Pipelines Framework
-  url: /datayoga-transform/
-- text: About Us
-  url: /about/
+    - text: DataYoga Transform
+      url: /datayoga-transform/
+- text: AI for Finance
+  url: /solutions/applied-ai-for-finance/
 - text: Resources
   url: /resources/
+- text: About Us
+  url: /about/
 - text: Contact Us
   url: /contact/

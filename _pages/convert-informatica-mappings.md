@@ -1,122 +1,93 @@
 ---
-layout: informatica_conversion
+layout: service-v3
 permalink: /convert-informatica-mappings/
-page_header_image: "/assets/images/page_header_2.jpg"
 title: "Convert Informatica PowerCenter Mappings | Automated Migration Solution"
+seo_title: "Convert Informatica PowerCenter Mappings | DataYoga"
+description: "Convert Informatica PowerCenter mappings to Snowflake, dbt or standard SQL with automated conversion that preserves business logic and validates results against the source."
 
-# Slider Section
-slider:
-  - image:
-      src: "/assets/images/mapping-conversion.png"  # New technical diagram needed
-      alt: "Informatica PowerCenter Mapping Conversion"
-    heading: "Automated Informatica Mapping Conversion"
-    heading2: "Convert Complex PowerCenter Mappings to Modern Platforms"
-    text: "Transform your Informatica PowerCenter mappings into modern, cloud-native code with automated conversion. Preserve business logic while gaining cloud scalability."
-    button:
-      name: "Try Assessment Tool"
-      link: "/informatica-migration-assessment"
+hero:
+  eyebrow: "Informatica mapping conversion"
+  heading: "Convert complex PowerCenter mappings to modern platforms."
+  paragraphs:
+    - "Transform your Informatica PowerCenter mappings into modern, cloud-native code with automated conversion. Preserve business logic while gaining cloud scalability."
+  buttons:
+    - name: "Start with an assessment"
+      link: "/informatica-migration-assessment/"
+    - name: "Talk to us"
+      link: "/#contact"
 
-# Technical Capabilities Section
-mapping_capabilities:
-  heading: "Mapping Conversion Capabilities"
-  text: "Comprehensive support for PowerCenter mapping elements"
-  list:
-    - name: "Source & Target Qualifiers"
-      icon: "/assets/images/icons/source-target.svg"
-      listitem:
-        - name: "Database source qualifiers"
-        - name: "Complex joins and lookups"
-        - name: "Multi-target support"
-    
-    - name: "Transformations"
-      icon: "/assets/images/icons/transform.svg"
-      listitem:
-        - name: "Expression transformations"
-        - name: "Aggregator conversions"
-        - name: "Router logic preservation"
-    
-    - name: "Advanced Features"
-      icon: "/assets/images/icons/advanced.svg"
-      listitem:
-        - name: "Custom functions"
-        - name: "Sequence generators"
-        - name: "Stored procedure calls"
+sections:
+  - type: cols
+    eyebrow: "Capabilities"
+    heading: "Mapping conversion capabilities"
+    text: "Comprehensive support for PowerCenter mapping elements."
+    items:
+      - heading: "Source and target qualifiers"
+        list:
+          - "Database source qualifiers"
+          - "Complex joins and lookups"
+          - "Multi-target support"
+      - heading: "Transformations"
+        list:
+          - "Expression transformations"
+          - "Aggregator conversions"
+          - "Router logic preservation"
+      - heading: "Advanced features"
+        list:
+          - "Custom functions"
+          - "Sequence generators"
+          - "Stored procedure calls"
 
-# Conversion Process Section
-conversion_process:
-  heading: "Mapping Conversion Process"
-  steps:
-    - bullet: 1
-      title: "Mapping Analysis"
-      subtitle1: "Deep inspection of mapping logic"
-      text: "Our tools analyze your PowerCenter mappings, identifying all transformations, dependencies, and custom logic."
-    
-    - bullet: 2
-      title: "Logic Extraction"
-      subtitle1: "Preserve business rules"
-      text: "Complex business logic is extracted and preserved, ensuring all transformations maintain their original functionality."
-    
-    - bullet: 3
-      title: "Code Generation"
-      subtitle1: "Modern code creation"
-      text: "Mappings are converted to optimized code for your target platform, whether it's SQL, Python, or platform-specific syntax."
-    
-    - bullet: 4
-      title: "Validation"
-      subtitle1: "Ensure accuracy"
-      text: "Automated testing compares source and target results to verify conversion accuracy."
+  - type: steps
+    eyebrow: "Process"
+    heading: "Mapping conversion process"
+    steps:
+      - title: "Mapping analysis"
+        subtitle: "Deep inspection of mapping logic"
+        text: "Our tools analyze your PowerCenter mappings, identifying all transformations, dependencies and custom logic."
+      - title: "Logic extraction"
+        subtitle: "Preserve business rules"
+        text: "Complex business logic is extracted and preserved, ensuring all transformations maintain their original functionality."
+      - title: "Code generation"
+        subtitle: "Modern code creation"
+        text: "Mappings are converted to optimized code for your target platform, whether it's SQL, Python or platform-specific syntax."
+      - title: "Validation"
+        subtitle: "Ensure accuracy"
+        text: "Automated testing compares source and target results to verify conversion accuracy."
 
-# Platform Support Section
-platform_support:
-  heading: "Target Platform Support"
-  text: "Convert mappings to leading cloud platforms"
-  platforms:
-    - name: "Snowflake"
-      description: "Optimize for Snowflake's unique SQL capabilities"
-      link: "/informatica-to-snowflake-migration"
-    
-    - name: "dbt"
-      description: "Transform mappings into modular dbt models"
-      link: "/informatica-to-dbt-migration"
-    
-    - name: "Custom SQL"
-      description: "Generate standard SQL for any platform"
+  - type: cols
+    eyebrow: "Targets"
+    heading: "Target platform support"
+    text: "Convert mappings to leading cloud platforms."
+    items:
+      - heading: "Snowflake"
+        text: "Optimize for Snowflake's unique SQL capabilities."
+        link: "/informatica-to-snowflake-migration/"
+        link_name: "Informatica to Snowflake"
+      - heading: "dbt"
+        text: "Transform mappings into modular dbt models."
+        link: "/informatica-to-dbt-migration/"
+        link_name: "Informatica to dbt"
+      - heading: "Custom SQL"
+        text: "Generate standard SQL for any platform."
 
-# Technical Examples Section
-conversion_examples:
-  heading: "Mapping Conversion Examples"
-  text: "See how complex mappings are converted"
-  examples:
-    - title: "Lookup Transformation"
-      before: "PowerCenter lookup with multiple conditions"
-      after: "Optimized SQL JOIN with enhanced performance"
-    
-    - title: "Expression Logic"
-      before: "Complex PowerCenter expressions"
-      after: "Clean, maintainable SQL functions"
-    
-    - title: "Aggregation Pipeline"
-      before: "Multi-stage aggregation workflow"
-      after: "Efficient cloud-native transformations"
+  - type: faq
+    eyebrow: "FAQ"
+    heading: "Mapping conversion FAQs"
+    questions:
+      - question: "What types of mappings can be converted?"
+        answer: "Our solution handles most PowerCenter mapping types including lookups, expressions, aggregators, routers and custom transformations."
+      - question: "How is complex business logic preserved?"
+        answer: "We extract and preserve all business logic, including custom functions and complex transformations, ensuring identical functionality in the target platform."
+      - question: "What's the typical conversion accuracy?"
+        answer: "Our automated conversion typically achieves over 90% accuracy, with built-in validation to ensure results match source system output."
 
-# Call to Action
 cta:
-  heading: "Ready to Convert Your PowerCenter Mappings?"
-  description: "Start with our automated assessment to understand your mapping complexity and conversion requirements."
-  button:
-    name: "Get Free Assessment"
-    link: "/informatica-migration-assessment"
-
-# FAQ Section
-faq:
-  heading: "Mapping Conversion FAQs"
-  questions:
-    - question: "What types of mappings can be converted?"
-      answer: "Our solution handles most PowerCenter mapping types including lookups, expressions, aggregators, routers, and custom transformations."
-    
-    - question: "How is complex business logic preserved?"
-      answer: "We extract and preserve all business logic, including custom functions and complex transformations, ensuring identical functionality in the target platform."
-    
-    - question: "What's the typical conversion accuracy?"
-      answer: "Our automated conversion typically achieves over 90% accuracy, with built-in validation to ensure results match source system output."
+  heading: "Ready to convert your PowerCenter mappings?"
+  text: "Start with our automated assessment to understand your mapping complexity and conversion requirements."
+  buttons:
+    - name: "Get an assessment"
+      link: "/informatica-migration-assessment/"
+    - name: "Talk to us"
+      link: "/#contact"
 ---
