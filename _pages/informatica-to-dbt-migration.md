@@ -9,7 +9,7 @@ hero:
   eyebrow: "Informatica to dbt"
   heading: "Informatica PowerCenter to dbt migration."
   paragraphs:
-    - "Modernize your data pipelines with automated conversion, preserving business logic and optimizing for cloud performance. Minimize risk and maximize ROI in your migration journey."
+    - "Convert your PowerCenter pipelines to dbt models automatically. The conversion preserves your business logic and optimizes for cloud performance, and it keeps the migration's risk low and its return on investment high."
   route: ["Informatica PowerCenter", "DataYoga Migrator", "dbt"]
   buttons:
     - name: "Download the white paper"
@@ -21,14 +21,14 @@ sections:
   - type: cols
     eyebrow: "Why migrate"
     heading: "The hidden costs of legacy pipelines"
-    text: "Maintaining legacy pipelines results in:"
+    text: "Keeping legacy pipelines running costs you in three ways:"
     items:
       - heading: "Increased costs"
-        text: "Ongoing expenses for software licensing and hardware maintenance."
+        text: "You keep paying for software licenses and hardware maintenance."
       - heading: "Data silos"
-        text: "Fragmented data preventing seamless integration and comprehensive analysis."
+        text: "Data split across separate systems is hard to integrate and analyze together."
       - heading: "Skill gap"
-        text: "Difficulty finding professionals skilled in both legacy and modern systems."
+        text: "Few engineers know both the legacy tools and modern systems."
 
   - type: cols
     eyebrow: "Key challenges"
@@ -36,44 +36,44 @@ sections:
     text: "Migrating from Informatica to dbt can be complex. Here are the key challenges you may encounter:"
     items:
       - heading: "Complex workflow translation"
-        text: "Mapping intricate Informatica processes to dbt's SQL-based transformations."
-      - heading: "System integration"
-        text: "Seamlessly connecting with existing data sources and platforms."
+        text: "Complex Informatica processes have to be mapped onto dbt's SQL-based transformations."
+      - heading: "Connecting existing systems"
+        text: "The new pipelines need to connect to your existing data sources and platforms."
       - heading: "Data quality assurance"
-        text: "Maintaining consistency and accuracy throughout the migration."
-      - heading: "Performance optimization"
-        text: "Ensuring efficient query execution in the new environment."
+        text: "Data has to stay consistent and accurate throughout the migration."
+      - heading: "Query performance"
+        text: "Queries need to run efficiently in the new environment."
 
   - type: steps
     eyebrow: "DataYoga Migrator"
     heading: "The migration process with DataYoga"
     steps:
       - title: "Assessment"
-        subtitle: "Comprehensive analysis for informed migration"
-        text: "Our assessment process identifies all data sources, data targets, lookup entities, transformations and expression types, producing a detailed report that classifies the complexity of each pipeline."
+        subtitle: "Know what you are migrating"
+        text: "We identify every data source, data target, lookup entity, transformation and expression type. The report classifies each pipeline by complexity."
       - title: "Conversion"
         subtitle: "Parse and process pipelines"
-        text: "Rewire passive transformations into a streamlined, linear flow and transform all blocks into our proprietary, target-agnostic format. This ensures that pipelines are ready to be optimized for any cloud environment in the subsequent rendering step."
+        text: "Passive transformations are rewired into a linear flow, and every block is converted into our proprietary, target-agnostic format. From that format, the rendering step optimizes the pipelines for the target environment."
       - title: "Rendering and optimization"
         subtitle: "Generate dbt artifacts"
-        text: "dbt models are generated, ensuring accurate dialect translation and optimization."
+        text: "Each pipeline is generated as dbt models, translated accurately into the target SQL dialect and optimized for it."
       - title: "Validation"
-        subtitle: "Ensuring data consistency"
-        text: "During this stage, all rendered artifacts are verified to function correctly and that data entities align precisely with those in the target database. Using automated comparison tools, the new pipelines are regression tested to ensure a full match with the legacy system."
+        subtitle: "Check that the data matches"
+        text: "We verify that every rendered artifact runs correctly and that its data entities match those in the target database. Automated comparison tools then regression-test the new pipelines to confirm they fully match the legacy system."
       - title: "Acceptance"
         subtitle: "End-to-end regression testing"
-        text: "Rendered artifacts are executed in the cloud platform. A detailed comparison is conducted of the target data entities with those from the legacy pipelines. This final verification ensures that the migration not only aligns perfectly with operational requirements but also maintains data integrity."
+        text: "The rendered artifacts run in the cloud platform, and we compare the resulting data entities in detail with those from the legacy pipelines. This final check confirms that the migration meets your operational requirements and that data integrity is intact."
 
   - type: cols
     eyebrow: "Why DataYoga"
     heading: "Why choose DataYoga Migrator?"
     items:
       - heading: "Specialized expertise"
-        text: "Deep understanding of both Informatica and dbt."
+        text: "We know both Informatica and dbt in depth."
       - heading: "Time and cost savings"
-        text: "Significantly reduce migration timelines and associated costs."
-      - heading: "Risk mitigation"
-        text: "Ensure data quality and consistency throughout the process."
+        text: "Significantly shorter timelines and lower migration costs."
+      - heading: "Lower risk"
+        text: "Data quality and consistency are checked at every stage."
 
   - type: faq
     eyebrow: "FAQ"
@@ -82,13 +82,13 @@ sections:
       - question: "How long does a typical migration take?"
         answer: "Migration timelines vary based on the complexity and scale of your existing workflows. Contact us for a personalized assessment."
       - question: "Will my existing data processes be disrupted during migration?"
-        answer: "DataYoga Migrator is designed to minimize disruption. We can work with you to plan a phased migration approach if needed."
+        answer: "DataYoga Migrator is designed to minimize disruption, and we can plan a phased migration with you if needed."
       - question: "What Informatica features does DataYoga Migrator support?"
-        answer: "We support a wide range of features including various transformations, mapplets and integration with major cloud data warehouses."
+        answer: "The Migrator supports a wide range of features, including transformations, mapplets and integration with major cloud data warehouses."
 
 cta:
-  heading: "Take the next step"
-  text: "Contact us to learn more about how we can transform your data processes and unlock the full potential of your data assets with dbt."
+  heading: "Plan your dbt migration"
+  text: "Contact us to talk through moving your Informatica pipelines to dbt."
   buttons:
     - name: "Schedule a demo"
       link: "/#contact"

@@ -9,7 +9,7 @@ hero:
   eyebrow: "Informatica migration assessment"
   heading: "Take the guesswork out of your Informatica migration project."
   paragraphs:
-    - "Clear, data-driven insights for confident migration planning. DataYoga's Migration Assessment removes uncertainty by providing a detailed view of mapping complexities, custom functions and hidden data dependencies, helping you make informed decisions every step of the way."
+    - "DataYoga's Migration Assessment shows you in detail how complex your mappings are, which custom functions they use and where the hidden data dependencies are, so you can plan each step of the migration from evidence."
   buttons:
     - name: "Request an assessment"
       link: "#request"
@@ -19,7 +19,7 @@ hero:
 sections:
   - type: cols
     eyebrow: "Why assess first"
-    heading: "Assessment benefits"
+    heading: "What the assessment covers"
     text: "The DataYoga Migrator Assessment Service lets you assess the feasibility and complexity of migrating your Informatica pipelines before committing to the migration."
     items:
       - heading: "Mapping complexity evaluation"
@@ -37,10 +37,10 @@ sections:
 
   - type: split
     eyebrow: "The assessment report"
-    heading: "Your roadmap to migration success starts with a comprehensive assessment."
+    heading: "A detailed view of your pipelines before you commit"
     paragraphs:
-      - "Understanding the feasibility and complexity of your Informatica pipelines is critical to planning a successful migration."
-      - "Our assessment report provides a detailed view of mapping complexities, custom functions and hidden dependencies, giving you the confidence to plan your migration effectively."
+      - "To plan a migration well, you need to know how feasible it is and how complex your Informatica pipelines are."
+      - "The report sets out mapping complexity, custom functions and hidden dependencies in detail, so you can plan from what is actually there."
     image:
       src: "/assets/images/informatica-assessment/DataYogaAssessmentReportScreenshot.jpg"
       alt: "Sample DataYoga Migrator assessment report showing pipeline counts, pipeline types and complexity distribution"
@@ -52,26 +52,26 @@ sections:
     steps:
       - title: "XML analysis"
         subtitle: "Extract and analyze mappings"
-        text: "We start by parsing and analyzing XML files to extract detailed information about mappings, identifying complexities and specialized functions embedded within."
+        text: "We parse and analyze the XML files and extract detailed information about each mapping, including how complex it is and which specialized functions it uses."
       - title: "Function and transformation analysis"
         subtitle: "Identify custom logic"
-        text: "Next, we identify custom functions and transformations, providing a clear understanding of proprietary logic and elements that may require additional attention during migration."
+        text: "We identify custom functions and transformations, so you know which proprietary logic may need extra attention during the migration."
       - title: "Database and entity discovery"
         subtitle: "Uncover hidden dependencies"
-        text: "We uncover all data entities, databases and hidden dependencies, including dblinks, ensuring a comprehensive view of your data ecosystem."
+        text: "We list every data entity and database and find hidden dependencies such as dblinks, which gives you a complete view of your data landscape."
       - title: "Complexity classification"
         subtitle: "Evaluate and categorize pipelines"
-        text: "Each pipeline is evaluated and classified based on its complexity, offering insights into the effort required for migration."
+        text: "Each pipeline is classified by complexity, which shows how much effort its migration will take."
       - title: "Comprehensive assessment report"
         subtitle: "A detailed migration roadmap"
-        text: "The process concludes with a detailed report, summarizing pipeline complexities, dependencies and a roadmap to guide your migration planning."
+        text: "You receive a detailed report that summarizes pipeline complexity and dependencies and sets out a roadmap for planning the migration."
 
   - type: form
     id: request
     eyebrow: "Request an assessment"
     heading: "Thinking of migrating your Informatica pipelines but not sure where to start?"
     paragraphs:
-      - "Start with our comprehensive assessment report. Gain visibility into mapping complexities, custom functions and hidden dependencies. Plus, the cost of the report will be deducted if you proceed with the migration project."
+      - "Start with an assessment report covering mapping complexity, custom functions and hidden dependencies. If you go ahead with the migration project, we deduct the cost of the report."
     action: "https://formspree.io/f/xvgovjly"
     subject: "Informatica assessment request from datayoga.io"
     button: "Request an assessment"
