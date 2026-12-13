@@ -9,7 +9,7 @@ hero:
   eyebrow: "Informatica mapping conversion"
   heading: "Convert complex PowerCenter mappings to modern platforms."
   paragraphs:
-    - "Transform your Informatica PowerCenter mappings into modern, cloud-native code with automated conversion. Preserve business logic while gaining cloud scalability."
+    - "Automated conversion turns your Informatica PowerCenter mappings into modern, cloud-native code. Your business logic carries over, and the new code scales with the cloud."
   buttons:
     - name: "Start with an assessment"
       link: "/informatica-migration-assessment/"
@@ -20,7 +20,7 @@ sections:
   - type: cols
     eyebrow: "Capabilities"
     heading: "Mapping conversion capabilities"
-    text: "Comprehensive support for PowerCenter mapping elements."
+    text: "Broad support for PowerCenter mapping elements, including:"
     items:
       - heading: "Source and target qualifiers"
         list:
@@ -43,13 +43,13 @@ sections:
     heading: "Mapping conversion process"
     steps:
       - title: "Mapping analysis"
-        subtitle: "Deep inspection of mapping logic"
-        text: "Our tools analyze your PowerCenter mappings, identifying all transformations, dependencies and custom logic."
+        subtitle: "Inspect the mapping logic"
+        text: "Our tools analyze your PowerCenter mappings and identify every transformation, dependency and piece of custom logic."
       - title: "Logic extraction"
         subtitle: "Preserve business rules"
-        text: "Complex business logic is extracted and preserved, ensuring all transformations maintain their original functionality."
+        text: "Complex business logic is extracted and preserved, so every transformation keeps its original behavior."
       - title: "Code generation"
-        subtitle: "Modern code creation"
+        subtitle: "Generate code for your target"
         text: "Mappings are converted to optimized code for your target platform, whether it's SQL, Python or platform-specific syntax."
       - title: "Validation"
         subtitle: "Ensure accuracy"
@@ -61,7 +61,7 @@ sections:
     text: "Convert mappings to leading cloud platforms."
     items:
       - heading: "Snowflake"
-        text: "Optimize for Snowflake's unique SQL capabilities."
+        text: "Optimized for Snowflake's SQL capabilities."
         link: "/informatica-to-snowflake-migration/"
         link_name: "Informatica to Snowflake"
       - heading: "dbt"
@@ -78,9 +78,9 @@ sections:
       - question: "What types of mappings can be converted?"
         answer: "Our solution handles most PowerCenter mapping types including lookups, expressions, aggregators, routers and custom transformations."
       - question: "How is complex business logic preserved?"
-        answer: "We extract and preserve all business logic, including custom functions and complex transformations, ensuring identical functionality in the target platform."
+        answer: "We extract all business logic, including custom functions and complex transformations, and reproduce it so it behaves identically on the target platform."
       - question: "What's the typical conversion accuracy?"
-        answer: "Our automated conversion typically achieves over 90% accuracy, with built-in validation to ensure results match source system output."
+        answer: "Automated conversion typically reaches over 90% accuracy, and built-in validation checks that the results match the source system's output."
 
 cta:
   heading: "Ready to convert your PowerCenter mappings?"

@@ -10,21 +10,34 @@
 </script>
 <style>
 /* hero */
-.hero .wrap{padding-block:104px 88px}
-.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);margin-top:18px;max-width:17ch}
+.hero .wrap{padding-block:56px 48px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,4.2vw,3.4rem);margin-top:14px;max-width:18ch}
 .hero h1 em{font-style:normal;color:var(--accent)}
-.hero .sub{font-size:1.18rem;color:var(--muted);max-width:58ch;margin-top:24px}
-.signature{margin-top:20px;font-family:var(--display);font-weight:500;font-size:1.05rem}
+.hero .sub{font-size:1.12rem;color:var(--muted);max-width:56ch;margin-top:18px}
+.signature{margin-top:14px;font-family:var(--display);font-weight:500;font-size:1.05rem}
 .signature span{color:var(--accent)}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.proof-line{display:inline-flex;align-items:center;gap:10px;margin-top:24px;font-size:.95rem;color:var(--muted);text-decoration:none;
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.proof-line{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-size:.95rem;color:var(--muted);text-decoration:none;
   padding:8px 14px 8px 8px;border:1px solid var(--line);border-radius:99px;background:var(--surface)}
 .proof-line b{font-family:var(--mono);font-weight:500;background:var(--green-soft);color:var(--green);padding:2px 10px;border-radius:99px}
 .proof-line:hover{border-color:var(--accent);color:var(--fg)}
-@media (max-width:900px){.hero .wrap{padding-block:60px 56px}}
+/* hero panel: problems mapped to services */
+.hero-panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px 24px}
+.hero-panel h2{font-family:var(--mono);font-size:.74rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.hero-panel ul{list-style:none;margin:10px 0 0;padding:0}
+.hero-panel li+li{border-top:1px solid var(--line)}
+.hero-panel a{display:block;padding:12px 0;text-decoration:none;color:var(--fg)}
+.hero-panel a b{display:block;font-weight:600}
+.hero-panel a span{display:block;font-size:.9rem;color:var(--muted);margin-top:2px}
+.hero-panel a:hover span{color:var(--accent)}
+.hero-panel-foot{margin-top:6px;padding-top:12px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+.hero-panel .hero-panel-foot a{display:inline;padding:0;color:var(--accent)}
+section{padding-block:72px}
+@media (max-width:600px){section{padding-block:52px}}
+@media (max-width:900px){.hero .wrap{padding-block:40px 40px;grid-template-columns:1fr;gap:32px}}
 
 /* results */
-.results{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+.results{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}
 .case{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:32px;display:grid;gap:18px;align-content:start}
 .case .route{font-family:var(--mono);font-size:.82rem;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .case .route b{color:var(--fg);font-weight:500}
@@ -139,8 +152,9 @@
   <!-- 01 Hero -->
   <div class="hero">
     <div class="wrap">
+      <div class="hero-copy">
       <div class="eyebrow">Data architecture &amp; engineering</div>
-      <h1>Get more from your data platform. <em>Without starting over.</em></h1>
+      <h1>Get more from your data platform <em>without starting over.</em></h1>
       <p class="sub">Costs creep up, pipelines slow down and new needs like AI don't always fit the platform you have. We help you design, build and evolve your data architecture: keep what works, fix what doesn't and add what's missing.</p>
       <p class="signature">DataYoga. <span>Data Agility by Design.</span></p>
       <div class="ctas">
@@ -148,6 +162,19 @@
         <a class="btn ghost" href="#results">See what's possible</a>
       </div>
       <a class="proof-line" href="#results"><b>$300K+ / year</b> saved for one client by moving compute, not data →</a>
+      </div>
+      <aside class="hero-panel" aria-labelledby="help-title">
+        <h2 id="help-title">What we help with</h2>
+        <ul>
+          <li><a href="#svc-optimization"><b>Paying more than you should?</b><span>Cost &amp; Performance Optimization →</span></a></li>
+          <li><a href="#svc-engineering"><b>Need better performance or new capabilities?</b><span>Data Platform Engineering →</span></a></li>
+          <li><a href="#svc-ai"><b>Want AI agents to use your data?</b><span>AI &amp; Agent Data Readiness →</span></a></li>
+          <li><a href="#svc-migration"><b>Want to adopt a new technology?</b><span>Platform Migration &amp; Re-architecting →</span></a></li>
+          <li><a href="#svc-architecture"><b>Building your data foundation?</b><span>Data Architecture &amp; Advisory →</span></a></li>
+          <li><a href="/etl-migration/"><b>Moving off legacy ETL?</b><span>Legacy ETL Modernization →</span></a></li>
+        </ul>
+        <p class="hero-panel-foot">Finance team? See <a href="/solutions/applied-ai-for-finance/">Applied AI for Finance →</a></p>
+      </aside>
     </div>
   </div>
 
@@ -156,8 +183,8 @@
     <div class="wrap">
       <div class="sec-head">
         <div class="eyebrow">Real results</div>
-        <h2>Same business needs. A better architecture.</h2>
-        <p>Real examples of what can happen when you rethink how data is processed, rather than automatically replacing the platform.</p>
+        <h2>Lower costs for the same business needs.</h2>
+        <p>Two projects where we changed how the data is processed instead of replacing the platform by default.</p>
       </div>
       <div class="results">
         <article class="case">
@@ -165,8 +192,8 @@
           <div class="metrics">
             <div class="metric"><div class="num">$300K+</div><div class="unit">saved per year in execution costs</div></div>
           </div>
-          <div class="tagline">Same data. Same logic. Different compute.</div>
-          <p>Selected compute-heavy data pipelines were moved from Databricks to Amazon EMR, reducing execution costs without moving the underlying data.</p>
+          <div class="tagline">Data and pipeline logic unchanged.</div>
+          <p>We moved selected compute-heavy data pipelines from Databricks to Amazon EMR. The underlying data stayed where it was, and execution costs went down.</p>
         </article>
         <article class="case">
           <div class="route"><b>Snowflake</b> → <b>DuckDB on Azure Batch</b></div>
@@ -174,7 +201,7 @@
             <div class="metric"><div class="from">~$260 per run</div><div class="num">&lt;$10<small>/ run</small></div><div class="unit">cost per batch run</div></div>
             <div class="metric"><div class="from">60 min per run</div><div class="num">10<small>min</small></div><div class="unit">runtime per batch run</div></div>
           </div>
-          <p>A slow, expensive Snowflake batch process was moved to DuckDB on Azure Batch and refactored for performance.</p>
+          <p>We moved a slow, expensive Snowflake batch process to DuckDB on Azure Batch and refactored it for performance.</p>
         </article>
       </div>
       <p class="closing"><a href="#contact">What could a different architecture do for your business?</a></p>
@@ -185,14 +212,14 @@
   <section id="situations">
     <div class="wrap">
       <div class="sec-head">
-        <div class="eyebrow">Recognize yourself</div>
+        <div class="eyebrow">Common situations</div>
         <h2>What are you trying to solve?</h2>
-        <p>Whether you are building your first enterprise data platform or evolving an established environment, the right architectural decisions can make a significant difference.</p>
+        <p>These six situations come up whether you are building your first enterprise data platform or evolving one you already have.</p>
       </div>
       <div class="situations">
         <div class="situation">
           <h3>Building your data foundation?</h3>
-          <p>With so many platforms and technologies to choose from, how do you know which ones fit your business without creating unnecessary complexity or future dependencies?</p>
+          <p>There are many platforms and technologies to choose from. Pick the ones that fit your business without creating unnecessary complexity or future dependencies.</p>
           <a class="arrow-link" href="#svc-architecture">Data Architecture &amp; Advisory →</a>
         </div>
         <div class="situation">
@@ -206,9 +233,19 @@
           <a class="arrow-link" href="#svc-engineering">Data Platform Engineering →</a>
         </div>
         <div class="situation">
+          <h3>Want AI agents to work with your data?</h3>
+          <p>Agents need data they can find, understand and trust, with access rules and cost limits that hold up under constant querying. Find out what your platform needs before you connect them.</p>
+          <a class="arrow-link" href="#svc-ai">AI &amp; Agent Data Readiness →</a>
+        </div>
+        <div class="situation">
           <h3>Want to change without starting over?</h3>
           <p>Adopting a new technology does not have to mean discarding your current platforms or rewriting everything. Identify what can stay, what needs to change and how to get there safely.</p>
           <a class="arrow-link" href="#svc-migration">Platform Migration &amp; Re-architecting →</a>
+        </div>
+        <div class="situation">
+          <h3>Moving off legacy ETL?</h3>
+          <p>Legacy ETL tools such as Informatica PowerCenter hold years of business logic. Move it to a modern platform with automated conversion and validation.</p>
+          <a class="arrow-link" href="/etl-migration/">Legacy ETL Modernization →</a>
         </div>
       </div>
     </div>
@@ -219,10 +256,10 @@
     <div class="wrap">
       <div class="arch">
         <div class="sec-head">
-          <div class="eyebrow">The architecture shift</div>
+          <div class="eyebrow">Our approach</div>
           <h2>Choosing a data platform doesn't mean choosing it for everything.</h2>
           <p>Different technologies excel at different things, and new engines keep changing what's practical and cost-effective. Often the data can stay where it is while the way it's processed or served changes.</p>
-          <p>That doesn't mean starting over. For each part of your architecture, we help you decide what to keep, what to improve, what to add and what to replace.</p>
+          <p>For each part of your architecture, we help you decide what to keep, what to improve, what to add and what to replace.</p>
         </div>
         <figure class="diagram" style="margin:0">
           <svg viewBox="0 0 600 440" role="img" aria-labelledby="dgTitle dgDesc" font-family="Geist, system-ui, sans-serif">
@@ -276,16 +313,15 @@
             <text x="300" y="424" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="10.5" fill="#585D72" letter-spacing=".5">INTEGRITY · SECURITY · GOVERNANCE · COMPLEXITY · COST</text>
             <line x1="20" y1="402" x2="580" y2="402" stroke="#DADDE9" stroke-dasharray="3 4"/>
           </svg>
-          <figcaption><span>You don't have to move your data to move forward.</span></figcaption>
+          <figcaption><span>Processing and serving change around a data foundation that stays where it is.</span></figcaption>
         </figure>
       </div>
       <div class="decisions">
-        <div class="decision"><span class="chip retain">Retain</span><h3>Preserve what works.</h3><p>Keep valuable platforms, data and business logic.</p></div>
-        <div class="decision"><span class="chip optimize">Optimize</span><h3>Make it work better.</h3><p>Improve performance, cost and processing patterns.</p></div>
-        <div class="decision"><span class="chip complement">Add</span><h3>Add where it matters.</h3><p>Introduce an engine, cache, index or processing path where it's needed.</p></div>
-        <div class="decision"><span class="chip replace">Replace</span><h3>Change what no longer fits.</h3><p>Replatform or reengineer selectively, where the evidence supports it.</p></div>
+        <div class="decision"><span class="chip retain">Retain</span><h3>What already works</h3><p>Keep valuable platforms, data and business logic.</p></div>
+        <div class="decision"><span class="chip optimize">Optimize</span><h3>What could work better</h3><p>Improve performance, cost and processing patterns.</p></div>
+        <div class="decision"><span class="chip complement">Add</span><h3>What's missing</h3><p>Introduce an engine, cache, index or processing path where it's needed.</p></div>
+        <div class="decision"><span class="chip replace">Replace</span><h3>What no longer fits</h3><p>Replatform or reengineer selectively, where the evidence supports it.</p></div>
       </div>
-      <p class="closing">The goal isn't more technology. It's the right combination for your data, your business and your economics.</p>
     </div>
   </section>
 
@@ -294,14 +330,15 @@
     <div class="wrap">
       <div class="sec-head">
         <div class="eyebrow">What we do</div>
-        <h2>Data architecture and engineering, built around your needs.</h2>
+        <h2>Data architecture and engineering services.</h2>
       </div>
       <div class="services">
-        <div class="service" id="svc-architecture"><h3><span class="n">01</span>Data Architecture &amp; Advisory</h3><p>Define the right data architecture, evaluate technologies and make informed decisions about cost, performance, scalability and flexibility, whether you're starting from scratch or building on what you have.</p><span></span></div>
+        <div class="service" id="svc-architecture"><h3><span class="n">01</span>Data Architecture &amp; Advisory</h3><p>Define the right data architecture, evaluate technologies and weigh the trade-offs between cost, performance, scalability and flexibility, whether you're starting from scratch or building on what you have.</p><span></span></div>
         <div class="service" id="svc-engineering"><h3><span class="n">02</span>Data Platform Engineering</h3><p>Design and implement data environments that combine ingestion, storage, processing, enrichment, indexing and serving technologies around actual business requirements.</p><span></span></div>
-        <div class="service" id="svc-optimization"><h3><span class="n">03</span>Cost &amp; Performance Optimization</h3><p>Identify where your current data architecture can be made more efficient. Benchmark alternatives, improve processing patterns and evaluate the total cost and operational impact of changes.</p><span></span></div>
-        <div class="service" id="svc-migration"><h3><span class="n">04</span>Platform Migration &amp; Re-architecting</h3><p>Move selected data processes or execution logic to better-suited platforms when justified. Refactor logic, benchmark performance and validate that business requirements continue to be met.</p><span></span></div>
-        <div class="service" id="svc-legacy"><h3><span class="n">05</span>Legacy ETL Modernization</h3><p>Preserve business logic while moving away from legacy tools. Use automation where appropriate to accelerate migration, reduce manual conversion effort and validate results.</p><a class="arrow-link" href="/etl-migration/">Learn more →</a></div>
+        <div class="service" id="svc-ai"><h3><span class="n">03</span>AI &amp; Agent Data Readiness</h3><p>Make your data usable by AI applications and agents without losing control of it. Define the business entities and metrics agents should rely on, expose them through governed APIs, search and vector indexes, and set the access rules, freshness and cost limits that production use needs. Validate that agents get the same answers as your reports.</p><span></span></div>
+        <div class="service" id="svc-optimization"><h3><span class="n">04</span>Cost &amp; Performance Optimization</h3><p>Identify where your current data architecture can be made more efficient. Benchmark alternatives, improve processing patterns and evaluate the total cost and operational impact of changes.</p><span></span></div>
+        <div class="service" id="svc-migration"><h3><span class="n">05</span>Platform Migration &amp; Re-architecting</h3><p>Move selected data processes or execution logic to better-suited platforms when justified. Refactor logic, benchmark performance and validate that business requirements continue to be met.</p><span></span></div>
+        <div class="service" id="svc-legacy"><h3><span class="n">06</span>Legacy ETL Modernization</h3><p>Preserve business logic while moving away from legacy tools. Use automation where appropriate to accelerate migration, reduce manual conversion effort and validate results.</p><a class="arrow-link" href="/etl-migration/">Learn more →</a></div>
       </div>
     </div>
   </section>
@@ -312,7 +349,7 @@
       <div class="sec-head">
         <div class="eyebrow">How we work with you</div>
         <h2>From architectural decisions to end-to-end delivery.</h2>
-        <p>Whether you need an independent perspective, help evaluating technologies, a proof of concept or full-scale implementation, we work with you wherever you are in your data journey.</p>
+        <p>You can bring us in for an independent perspective, for help evaluating technologies, for a proof of concept or for a full-scale implementation.</p>
       </div>
       <div class="engage">
         <div class="eng"><h3>Advise &amp; assess</h3><p>Review your existing architecture or planned investment, identify opportunities and develop a practical roadmap. You can take it from there on your own.</p></div>
@@ -328,8 +365,8 @@
     <div class="wrap why">
       <div class="sec-head">
         <div class="eyebrow">Why DataYoga</div>
-        <h2>Architecture expertise. Hands-on engineering.</h2>
-        <p>We combine data architecture and engineering experience with the ability to understand, transform and validate complex data logic across technologies. We don't stop at recommending a better architecture: we can help you prove it and put it into production.</p>
+        <h2>Architecture expertise backed by hands-on engineering.</h2>
+        <p>We combine data architecture and engineering experience with the ability to understand, transform and validate complex data logic across technologies. Beyond recommending an architecture, we can help you prove it and put it into production.</p>
         <div class="links">
           <a class="arrow-link" href="/about/">Meet the team →</a>
           <a class="arrow-link" href="#approach">See our approach ↑</a>
@@ -348,8 +385,8 @@
     <div class="wrap">
       <div class="sec-head">
         <div class="eyebrow">Platforms</div>
-        <h2>Every piece of the data puzzle.</h2>
-        <p>From ingestion to whoever queries the data, we work across the modern data landscape and choose technologies on their merits, not out of habit.</p>
+        <h2>Technologies we work with.</h2>
+        <p>We work across the modern data stack, from ingestion to the people and systems that query the data, and choose each technology on its merits.</p>
       </div>
       <div class="stack">
         <div class="layer"><h3>BI &amp; analytics<small>Who queries</small></h3><ul>

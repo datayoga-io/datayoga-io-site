@@ -14,43 +14,43 @@ hero:
 overview:
   heading: "Use DataYoga to migrate your legacy ETL to the cloud"
   paragraphs:
-    - "DataYoga is your partner, simplifying the migration of legacy ETL processes to the cloud. Our platform specifically caters to the nuanced demands of businesses undergoing ETL transformation."
-    - "We are committed to helping you plan and reach your migration deadlines."
+    - "DataYoga helps you move legacy ETL processes to the cloud. Our platform is built for the specific problems a business runs into when it converts its ETL."
+    - "We help you plan the migration and meet its deadlines."
 
 benefits:
-  - heading: "Automatic conversion"
+  - heading: "Automated conversion and validation"
     paragraphs:
-      - "Accelerate your cloud migration projects by automating over 90% of the process and 100% of the validations, significantly reducing the time to completion and enhancing your return on investment. This robust automation strategy minimizes human errors and ensures a higher quality migration, facilitating a smooth and reliable transition to any cloud platform."
+      - "DataYoga automates over 90% of the migration process and 100% of the validations. That shortens the project significantly and improves its return on investment. Automation also means fewer human errors and a higher-quality, more reliable migration to any cloud platform."
   - heading: "Migrate anywhere"
     paragraphs:
-      - "Convert to all leading cloud DBs, ETL and ELT frameworks, including Snowflake, Databricks, BigQuery and dbt."
-      - "Our platform ensures precise migration and enhances your system's performance with target-specific configurations, making the most of your specific cloud database's capabilities. This approach not only optimizes cloud efficiency and scalability but also significantly boosts your operational efficiency. Your data pipelines will be robust and ready for future technological advancements."
+      - "Convert to all the leading cloud databases and ETL and ELT frameworks, including Snowflake, Databricks, BigQuery and dbt."
+      - "Each target gets its own configuration, so the migration is precise and the pipelines use what your cloud database can do. That improves performance, efficiency and scalability in the cloud and significantly boosts operational efficiency. The pipelines you end up with are robust and ready for whatever technology comes next."
   - heading: "Minimize risk"
     paragraphs:
-      - "Minimize the risks associated with manual conversions. A built-in validation process is automatically created for each transformation, checking the integrity and consistency of data, ensuring any potential issues are identified and resolved early. Our preliminary assessments detect potential obstacles before the migration begins, allowing for timely and effective planning. This proactive approach not only maintains the quality and reliability of your data infrastructure but also minimizes downtime and operational disruptions."
+      - "Manual conversion carries risk. DataYoga automatically creates a validation for each transformation that checks data integrity and consistency, so problems are found and fixed early. A preliminary assessment finds obstacles before the migration starts, which leaves time to plan around them. Together, these keep your data infrastructure reliable and minimize downtime and disruption."
 
 how_it_works:
   heading: "From assessment to validated pipelines."
-  text: "Use DataYoga to assess your current ETL's migration complexity, then migrate with ease to any leading cloud."
+  text: "Assess how complex your current ETL will be to migrate, then move it to any leading cloud."
 
 process:
   heading: "Our migration process"
   steps:
     - title: "Assessment"
-      subtitle: "Comprehensive analysis for informed migration"
-      text: "Our assessment process identifies all data sources, data targets, lookup entities, transformations and expression types, producing a detailed report that classifies the complexity of each pipeline."
+      subtitle: "Know what you are migrating"
+      text: "We identify every data source, data target, lookup entity, transformation and expression type. The report classifies each pipeline by complexity."
     - title: "Conversion"
       subtitle: "Parse and process pipelines"
-      text: "Rewire passive transformations into a streamlined, linear flow and transform all blocks into our proprietary, target-agnostic format. This ensures that pipelines are ready to be optimized for any cloud environment in the subsequent rendering step."
+      text: "Passive transformations are rewired into a linear flow, and every block is converted into our proprietary, target-agnostic format. From that format, the rendering step optimizes the pipelines for any cloud environment."
     - title: "Rendering"
       subtitle: "Generate artifacts in a specific dialect"
-      text: "Artifacts are generated tailored to specific cloud targets, ensuring accurate dialect translation and optimization. This process meticulously adapts your pipelines to the unique requirements and capabilities of your chosen cloud platform."
+      text: "Artifacts are generated for your chosen cloud platform, translated accurately into its dialect and adapted to its requirements and capabilities."
     - title: "Validation"
-      subtitle: "Ensuring data consistency"
-      text: "During this stage, all rendered artifacts are verified to function correctly and that data entities align precisely with those in the target database. Using automated comparison tools, the new pipelines are regression tested to ensure a full match with the legacy system."
+      subtitle: "Check that the data matches"
+      text: "We verify that every rendered artifact runs correctly and that its data entities match those in the target database. Automated comparison tools then regression-test the new pipelines to confirm they fully match the legacy system."
     - title: "Acceptance"
       subtitle: "End-to-end regression testing"
-      text: "Rendered artifacts are executed in the cloud platform. A detailed comparison is conducted of the target data entities with those from the legacy pipelines. This final verification ensures that the migration not only aligns perfectly with operational requirements but also maintains data integrity."
+      text: "The rendered artifacts run in the cloud platform, and we compare the resulting data entities in detail with those from the legacy pipelines. This final check confirms that the migration meets your operational requirements and that data integrity is intact."
 
 questions:
   heading: "The top 3 questions in a cloud migration project"
@@ -91,6 +91,6 @@ informatica:
 
 cta:
   heading: "Have a project in mind?"
-  text: "Reach out to see how we can help you achieve your operational cost targets by migrating your ETL to the cloud with DataYoga."
+  text: "Tell us about your ETL, and we'll look at how moving it to the cloud with DataYoga can help you meet your operational cost targets."
   button: "Let's talk about your migration"
 ---
